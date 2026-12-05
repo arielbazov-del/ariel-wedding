@@ -1583,3 +1583,9 @@ html body #rsvp-section .demo-notice { background: rgba(243,238,229,.94); border
   html body #venue-section .shared-garden-container, html body #venue-section .venue-map-container { height: 38svh !important; min-height: 0 !important; width: 100%; margin: 0; }
   html body #venue-section .venue-nav-buttons { margin-top: 3svh; }
 }
+
+/* Scroll cue sits right under the names and date (user request 05.12.2026) */
+#hero-invitation-scene .hero-text .scroll-indicator { margin: 3.5svh auto 0; }
+
+/* Scroll cue sits right under the names and date (user request 05.12.2026) */
+#hero-invitation-scene .hero-text .scroll-indicator { margin: 3.5svh auto 0; }

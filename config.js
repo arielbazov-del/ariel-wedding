@@ -52,14 +52,14 @@ const WEDDING_CONFIG = {
     envelopeCta: 'געו לפתיחת ההזמנה',
     envelopeSkip: 'דלגו לפרטים',
 
-    heroSouls: 'שתי נשמות, גורל אחד',
-    heroStory: 'סיפור אהבה שנכתב בידי ה׳',
+    heroSouls: 'שתי נשמות שחיפשו זו את זו – ומצאו',
+    heroStory: 'וברוך ה׳, הסיפור שלנו מגיע אל החופה',
     heroScroll: 'גללו מטה',
 
     invitationTitle: 'בשעה טובה ומוצלחת, אנחנו מתחתנים!',
-    invitationBody: 'נשמח שתהיו איתנו ביום שלנו.',
+    invitationBody: 'הלב שלנו לא יהיה שלם בלעדיכם – בואו לשמוח איתנו ברגע שחיכינו לו כל החיים.',
 
-    countdownTitle: 'סופרים את הרגעים עד שניפגש',
+    countdownTitle: 'כל שנייה מקרבת אותנו אל החופה',
     countdownLabels: { days: 'ימים', hours: 'שעות', minutes: 'דקות', seconds: 'שניות' },
     addToCalendar: 'הוסיפו ליומן',
 
@@ -84,7 +84,7 @@ const WEDDING_CONFIG = {
     rsvpError: 'אופס, משהו השתבש. נסו שוב בבקשה.',
     rsvpAlreadySubmitted: 'כבר קיבלנו את התשובה שלכם. רוצים לעדכן?',
 
-    footerMessage: 'מחכים לכם באהבה',
+    footerMessage: 'מחכים לחבק אתכם, באהבה גדולה',
   },
 
   /* ── Design Tokens ──────────────────────────────── */
