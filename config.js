@@ -57,7 +57,7 @@ const WEDDING_CONFIG = {
     heroScroll: 'גללו מטה',
 
     invitationTitle: 'בשעה טובה ומוצלחת, אנחנו מתחתנים!',
-    invitationBody: 'הלב שלנו לא יהיה שלם בלעדיכם – בואו לשמוח איתנו ברגע שחיכינו לו כל החיים.',
+    invitationBody: 'נשמח לראותכם ולחגוג יחד את היום המיוחד שלנו.',
 
     countdownTitle: 'כל שנייה מקרבת אותנו אל החופה',
     countdownLabels: { days: 'ימים', hours: 'שעות', minutes: 'דקות', seconds: 'שניות' },
