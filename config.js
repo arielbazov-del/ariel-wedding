@@ -28,12 +28,12 @@ const WEDDING_CONFIG = {
     timezone: 'Asia/Jerusalem',
   },
   schedule: [
-    { time: '18:00', label: 'קבלת פנים', icon: '🥂' },
-    { time: '19:30', label: 'חופה וקידושין', icon: '💍' },
-    { time: '20:00', label: 'יאללה בלאגן!', icon: '🎉' },
+    { time: '19:30', label: 'קבלת פנים', icon: '🥂' },
+    { time: '20:30', label: 'חופה וקידושין', icon: '💍' },
+    { time: '21:15', label: 'יאמה ברדק!', icon: '🎉' },
   ],
   // The countdown target – reception start in Israel time
-  countdownTarget: '2027-02-24T18:00:00',
+  countdownTarget: '2027-02-24T19:30:00',
 
   /* ── Venue ──────────────────────────────────────── */
   venue: {
@@ -114,9 +114,9 @@ const WEDDING_CONFIG = {
   /* ── RSVP Backend (Phase 2) ─────────────────────── */
   rsvp: {
     // Set to true when backend is connected
-    backendEnabled: false,
-    // Endpoint for RSVP submissions
-    endpoint: '/api/rsvp',
+    backendEnabled: true,
+    // Google Apps Script web app (writes to the sheet "אישורי הגעה – חתונת אריאל ואריאל")
+    endpoint: 'https://script.google.com/macros/s/AKfycbwl-sh6PFiwFG_REG5AzNcCUS_LqhchQWSFEX7ZpKETW3v7RZDw5dsf4NU3qZrjzwsNVg/exec',
   },
 
   /* ── Calendar Event ─────────────────────────────── */
@@ -124,7 +124,7 @@ const WEDDING_CONFIG = {
     title: 'החתונה של אריאל ואריאל 💕',
     description: 'חתונה של אריאל ונונו ואריאל בעזוב',
     location: 'YARA — יארה, רחוב צה״ל 8, חדרה',
-    startDateTime: '2027-02-24T18:00:00',
+    startDateTime: '2027-02-24T19:30:00',
     endDateTime: '2027-02-25T01:00:00',
   },
 };

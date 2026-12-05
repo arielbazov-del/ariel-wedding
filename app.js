@@ -262,9 +262,9 @@ document.addEventListener('DOMContentLoaded', () => {
         year: 'numeric', month: '2-digit', day: '2-digit',
         hour: '2-digit', minute: '2-digit', second: '2-digit', hour12: false,
       });
-      // Target is 2027-02-24 18:00 Israel time
+      // Target is 2027-02-24 19:30 Israel time
       // We can calculate the offset by comparing a known Date to its Israel representation
-      const target = C.countdownTarget; // "2027-02-24T18:00:00"
+      const target = C.countdownTarget; // "2027-02-24T19:30:00"
       // Parse as "this string means Israel time"
       const parts = target.match(/(\d{4})-(\d{2})-(\d{2})T(\d{2}):(\d{2}):(\d{2})/);
       if (!parts) return Date.now();
@@ -604,10 +604,12 @@ document.addEventListener('DOMContentLoaded', () => {
       if (C.rsvp.backendEnabled) {
         fetch(C.rsvp.endpoint, {
           method: 'POST',
-          headers: { 'Content-Type': 'application/json' },
+          // text/plain keeps it a simple request (Google Apps Script has no CORS preflight)
+          headers: { 'Content-Type': 'text/plain;charset=utf-8' },
           body: JSON.stringify(data),
         })
         .then(r => { if (!r.ok) throw new Error(r.status); return r.json(); })
+        .then(res => { if (!res || !res.ok) throw new Error('rejected'); })
         .then(() => showSuccess(data))
         .catch(() => showError());
       } else {
