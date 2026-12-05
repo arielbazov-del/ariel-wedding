@@ -1589,3 +1589,11 @@ html body #rsvp-section .demo-notice { background: rgba(243,238,229,.94); border
 
 /* Scroll cue sits right under the names and date (user request 05.12.2026) */
 #hero-invitation-scene .hero-text .scroll-indicator { margin: 3.5svh auto 0; }
+
+/* ═══ SOFTER HALO (05.12.2026, user request): less white glow behind the text, the sunset shows through ═══ */
+#hero-invitation-scene .hero-text::before { background: radial-gradient(closest-side, rgba(249,246,240,0.20), rgba(249,246,240,0.09) 60%, transparent); }
+.cd6 .cd6-content::before { background: radial-gradient(closest-side, rgba(243,238,229,.30), rgba(234,227,214,.14) 62%, transparent); }
+.wm-veil { background: linear-gradient(180deg, rgba(249,246,240,0.06) 0%, rgba(249,246,240,0.12) 52%, rgba(249,246,240,0.22) 72%, rgba(249,246,240,0.20) 100%); }
+#hero-invitation-scene .hero-bride, #hero-invitation-scene .hero-groom { text-shadow: 0 3px 16px rgba(251,248,242,0.45); }
+#hero-invitation-scene .hero-souls, #hero-invitation-scene .hero-story, #hero-invitation-scene .hero-date { text-shadow: 0 1px 8px rgba(251,248,242,0.55); }
+#footer-section .section-content::before { background: radial-gradient(closest-side, rgba(249,246,240,0.30), rgba(249,246,240,0.14) 60%, transparent); }
